@@ -1,0 +1,382 @@
+  /* ===== Mess Menu Contact Page Styling ===== */
+  body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* ---------- NAVBAR ---------- */
+/* ---------- NAVBAR ---------- */
+header.navbar {
+  background: linear-gradient(90deg, #e55a1e, #e55a1e);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background 0.4s ease-in-out;
+}
+
+/* Center logo at left, links pushed to extreme right */
+.navbar .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  margin-left: auto; /* Pushes navbar to right corner */
+}
+
+nav a {
+  color: white;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+
+/* Navbar links aligned right */
+nav {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #ffeb3b;
+  transition: width 0.3s;
+} */
+ .nav-links a {
+  margin-left: 1rem;
+  font-weight: 500;
+  transition: color 0.3s;
+} 
+
+ 
+
+ .nav-links a:hover {
+  color: #ffeb3b;
+   transform: scale(1.05); 
+}
+
+/* ---------- CONTACT FORM ---------- */
+/* ---------- CONTACT FORM (Upgraded Design) ---------- */
+.contact-form {
+  text-align: center;
+  margin: 3rem auto;
+  padding: 3rem 1rem;
+  position: relative;
+  max-width: 900px;
+  background: linear-gradient(135deg, #f7ad63,   #f7ad63,  #f7ad63);
+  border-radius: 16px;
+  box-shadow: inset 0 0 30px rgba(255, 255, 255, 0.4),
+              0 8px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  animation: fadeIn 1s ease;
+}
+
+/* Decorative light effects */
+.contact-form::before,
+.contact-form::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.5;
+  z-index: 0;
+}
+
+.contact-form::before {
+  width: 180px;
+  height: 180px;
+  top: -40px;
+  left: -60px;
+  background: rgba(220, 137, 21, 0.35);
+}
+
+.contact-form::after {
+  width: 220px;
+  height: 220px;
+  bottom: -60px;
+  right: -70px;
+  background: rgba(235, 136, 24, 0.35);
+}
+
+.contact-form h2 {
+  color: #0d47a1;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.6);
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Form Card ---------- */
+form {
+  max-width: 460px;
+  background: rgba(255, 255, 255, 0.9);
+  margin: 0 auto;
+  padding: 2.2rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(30, 136, 229, 0.2);
+  backdrop-filter: blur(6px);
+  position: relative;
+  z-index: 2;
+  transition: all 0.4s ease;
+}
+
+form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(30, 136, 229, 0.25);
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0 0.3rem;
+  text-align: left;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #cfd8dc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.85);
+  transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #f50b36;
+  box-shadow: 0 0 8px rgba(30, 136, 229, 0.4);
+  background: #ffffff;
+}
+
+/* ---------- Radio Buttons ---------- */
+.radio-group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.2rem;
+}
+
+.radio-group label {
+  background: #f0f4ff;
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  padding: 0.5rem 0.8rem;
+  flex: 1;
+  margin: 0 0.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 0.9rem;
+  color: #0d47a1;
+}
+
+.radio-group label:hover {
+  background: #e3f2fd;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(30, 136, 229, 0.15);
+}
+
+.radio-group input[type="radio"] {
+  margin-right: 6px;
+  accent-color: #1e88e5;
+}
+
+/* ---------- Button ---------- */
+.btn-primary {
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  width: 100%;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(30, 136, 229, 0.2);
+}
+
+.btn-primary:hover {
+  background-color: #1565c0;
+  transform: scale(1.04);
+  box-shadow: 0 6px 16px rgba(30, 136, 229, 0.35);
+}
+
+
+/* ---------- RADIO BUTTONS ---------- */
+.radio-group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.2rem;
+}
+
+.radio-group label {
+  background: #f0f4ff;
+  border: 1px solid #cfd8dc;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  flex: 1;
+  margin: 0 0.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.radio-group label:hover {
+  background: #e3f2fd;
+  transform: translateY(-2px);
+}
+
+.radio-group input[type="radio"] {
+  margin-right: 6px;
+  accent-color: #1e88e5;
+}
+
+/* ---------- BUTTON ---------- */
+.btn-primary {
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1565c0;
+  transform: scale(1.03);
+}
+
+/* ---------- FAQ SECTION ---------- */
+.faq {
+  margin: 3rem auto;
+  max-width: 600px;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+details {
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+details[open] {
+  background: #f5f7fa;
+  border-left: 3px solid #e4a718;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+summary {
+  font-weight: bold;
+  color: #daad17;
+  font-size: 1rem;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background-color:  #e13838;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ---------- SUBSCRIBE CHECKBOX BUTTON ---------- */
+.subscribe-label {
+  display: inline-block;
+  background: linear-gradient(90deg, #1e88e5, #42a5f5);
+  color: white;
+  font-weight: 600;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(30, 136, 229, 0.3);
+  user-select: none;
+  margin-top: 1rem;
+}
+
+.subscribe-label:hover {
+  background: linear-gradient(90deg, #1565c0, #2196f3);
+  transform: translateY(-2px);
+}
+
+/* Hide the default checkbox */
+.subscribe-label input[type="checkbox"] {
+  display: none;
+}
+
+/* When checked, change button color */
+.subscribe-label input[type="checkbox"]:checked + span {
+  background: linear-gradient(90deg, #2e7d32, #43a047);
+  box-shadow: 0 6px 14px rgba(46, 125, 50, 0.4);
+}
+
